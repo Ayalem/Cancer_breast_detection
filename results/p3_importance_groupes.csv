@@ -1,0 +1,11 @@
+Groupe,Taille,Baisse PR-AUC,Écart-type
+"radius_mean, perimeter_mean, area_mean, radius_se, perimeter_se, area_se, radius_worst, perimeter_worst, area_worst",9,0.22376483643259906,0.04954736274718216
+"compactness_mean, concavity_mean, concave_points_mean, compactness_worst, concavity_worst, concave_points_worst",6,0.09927997465014447,0.031552359141185975
+"texture_mean, texture_worst",2,0.02639083159969101,0.015909195429696262
+"compactness_se, concavity_se, concave_points_se, fractal_dimension_se",4,0.005025959410529661,0.0037178461883586754
+"smoothness_mean, smoothness_worst",2,0.0033691109009056693,0.002781120679289919
+"symmetry_mean, symmetry_worst",2,0.0032523621297663517,0.0029547225708807007
+texture_se,1,0.0014762229622659842,0.0021488820067930067
+"fractal_dimension_mean, fractal_dimension_worst",2,0.0009945660572623857,0.001529309612262497
+symmetry_se,1,0.0002230641670552291,0.0004527098777716904
+smoothness_se,1,9.630768403767383e-05,0.000558804204626486

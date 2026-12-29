@@ -1,0 +1,8 @@
+Modèle,PR-AUC interne,Combinaisons,Meilleurs paramètres
+Régression logistique,0.9949413585778274,120,C=1; class_weight=None; reduce=passthrough
+SVM,0.9959309840579191,320,C=10; class_weight=None; gamma=0.01; reduce=CorrelationPruner()
+KNN,0.9893526492322963,224,"n_neighbors=21; p=2; weights=distance; reduce=PCA(n_components=15, random_state=42)"
+Naive Bayes,0.9829901509278217,16,"reduce=PCA(n_components=5, random_state=42); scaler=PowerTransformer()"
+Random Forest,0.9876710776305458,20,class_weight=balanced; max_depth=8; max_features=sqrt; min_samples_leaf=1
+Gradient Boosting,0.9930379405372076,20,learning_rate=0.178; max_depth=1; n_estimators=307; subsample=0.8989
+Vote souple,0.9948979543273418,2,"weights=(2, 2, 1)"
