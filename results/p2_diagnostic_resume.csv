@@ -1,0 +1,7 @@
+Indicateur,Valeur
+"Paires |r| > 0,9",21.0
+|r| maximal,0.9978
+Variables à VIF > 10,24.0
+Variables à asymétrie > 1,23.0
+Idem après Yeo-Johnson,0.0
+Composantes pour 95 % de la variance,10.0

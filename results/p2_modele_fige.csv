@@ -1,0 +1,6 @@
+Élément,Valeur
+Modèle,SVM
+Paramètres,C=10; class_weight=None; gamma=0.01; reduce=CorrelationPruner()
+Seuil,-0.2521999765943157
+F2 interne,0.9726967532726516
+Probabilité calibrée équivalente,0.36390635246170616

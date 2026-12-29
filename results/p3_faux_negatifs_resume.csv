@@ -1,0 +1,9 @@
+Indicateur,Valeur
+Malins (apprentissage),170.0
+Ratés au moins 1 fois sur 3,6.0
+Ratés 3 fois sur 3,3.0
+SVM article : ratés au moins 1 fois,12.0
+SVM article : ratés 3 fois sur 3,7.0
+Position médiane des ratés,0.2833242901067099
+Position médiane des détectés,1.0100889042714312
+Variables comparées,25.0

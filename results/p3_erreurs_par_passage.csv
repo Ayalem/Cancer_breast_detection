@@ -1,0 +1,19 @@
+Modèle,Variante,Cancers manqués,Fausses alertes
+SVM,baseline,8.4,5.6
+Arbre de décision,baseline,22.6,20.0
+Naive Bayes,baseline,21.8,16.4
+KNN,baseline,15.4,2.6
+Régression logistique,réglé,10.6,5.6
+Régression logistique,réglé + seuil F2,7.6,9.6
+SVM,réglé,9.0,4.4
+SVM,réglé + seuil F2,6.0,11.4
+KNN,réglé,17.6,2.4
+KNN,réglé + seuil F2,8.0,22.8
+Naive Bayes,réglé,22.0,11.8
+Naive Bayes,réglé + seuil F2,12.6,23.6
+Random Forest,réglé,9.6,12.6
+Random Forest,réglé + seuil F2,5.6,21.2
+Gradient Boosting,réglé,10.6,5.6
+Gradient Boosting,réglé + seuil F2,5.8,18.0
+Vote souple,réglé,9.4,3.6
+Vote souple,réglé + seuil F2,6.4,7.8
