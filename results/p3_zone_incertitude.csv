@@ -1,0 +1,9 @@
+Modèle,Variante,Cas renvoyés,Cas renvoyés (%),Cancers renvoyés,Cancers manqués,Fausses alertes,Erreurs captées (%)
+SVM (article),sans zone,0.0,0.0,0.0,8.4,5.6,0.0
+SVM (article),zone 5%,27.6,4.8506151142355005,13.4,5.4,0.4,58.57142857142856
+SVM (article),zone 10%,54.4,9.560632688927944,32.2,4.0,0.0,71.42857142857143
+SVM (article),zone 15%,77.2,13.567662565905097,41.4,3.0,0.0,78.57142857142857
+SVM retenu,sans zone,0.0,0.0,0.0,6.0,11.4,0.0
+SVM retenu,zone 5%,28.2,4.956063268892795,7.4,3.4,3.6,59.77011494252873
+SVM retenu,zone 10%,55.4,9.736379613356766,14.0,1.8,0.6,86.20689655172413
+SVM retenu,zone 15%,82.4,14.481546572934972,22.6,1.0,0.2,93.10344827586206
